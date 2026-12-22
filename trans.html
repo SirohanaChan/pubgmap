@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>한영 변환기</title>
+  <link rel="stylesheet" href="trans.css">
+</head>
+<body>
+  <main class="wrap">
+    <header class="head">
+    </header>
+
+    <div class="modes" role="tablist">
+      <button class="mode active" data-mode="e2k" role="tab">영한</button>
+      <button class="mode" data-mode="k2e" role="tab">한영</button>
+    </div>
+
+    <section class="panel">
+      <label for="input" class="label" id="inLabel"></label>
+      <textarea id="input" spellcheck="false" autofocus placeholder=""></textarea>
+    </section>
+
+    <div class="actions">
+      <button id="swap" class="btn ghost" title="결과를 입력으로 옮기고 방향 바꾸기">⇅</button>
+      <button id="clear" class="btn ghost">지우기</button>
+    </div>
+
+    <section class="panel out">
+      <div class="out-head">
+        <span class="label" id="outLabel">한글 결과</span>
+        <button id="copy" class="btn">복사</button>
+      </div>
+      <div id="output" class="output" aria-live="polite"></div>
+    </section>
+
+  </main>
+  <div id="toast" class="toast">복사했어요</div>
+  <script src="trans.js"></script>
+</body>
+</html>
